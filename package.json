@@ -1,0 +1,45 @@
+{
+  "name": "cineru-scrapper",
+  "version": "0.1.0",
+  "description": "Cineru.lk scrapper — lightweight Sinhala subtitle & movie download-link scraper (search, details, subtitle zips, quality tiers, host links, token → real URL resolution). Built by Dew Coders.",
+  "main": "index.js",
+  "bin": {
+    "cineru-scrapper": "./bin/cineru-scrapper.js"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "bin"
+  ],
+  "scripts": {
+    "test": "node --test test/cineru.test.js test/cli.test.js",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "cineru",
+    "movie",
+    "scraper",
+    "scrapper",
+    "sinhala",
+    "subtitles",
+    "download",
+    "dew-coders"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Hansa Dewmina"
+  },
+  "contributors": [
+    "Dew Coders"
+  ],
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.1.0",
+    "picocolors": "^1.1.1",
+    "prompts": "^2.4.2"
+  }
+}
